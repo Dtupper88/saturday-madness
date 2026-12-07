@@ -1,6 +1,7 @@
+
 [build]
-  command = "npm run build"
-  publish = "dist"
+  command = "unzip -o Saturday_Madness_Logo_Integrated.zip -d . && cd saturday-madness && npm install && npm run build"
+  publish = "saturday-madness/dist"
 
 [[redirects]]
   from = "/*"
